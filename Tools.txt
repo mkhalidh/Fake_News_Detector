@@ -1,0 +1,15 @@
+Tools & Infrastructure → ML me libraries (pandas, numpy, scikit-learn) backbone hoti hain. Har ek library ek domain cover karti hai:
+
+numpy → numerical computation
+
+pandas → data handling (tables, CSVs)
+
+matplotlib/seaborn → visualization
+
+scikit-learn → ML algorithms + evaluation
+
+joblib → model save/load
+
+flask/fastapi/uvicorn → deployment
+
+nltk → text preprocessing

@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-sans;
+}
+
+
+/* Optional: dark mode */
+html {
+  color-scheme: light dark;
+}
+
+@layer components {
+  .btn {
+    @apply relative inline-block 
+           px-3 py-1.5 text-xs    /* 📱 Mobile: small */
+           sm:px-4 sm:py-2 sm:text-sm   /* 📲 Tablet */
+           md:px-6 md:py-3 md:text-base /* 💻 Desktop */
+           font-semibold rounded-full 
+           overflow-hidden cursor-pointer;
+    border: none;
+    outline: none;
+    z-index: 0;
+  }
+
+  .btn span {
+    position: relative;
+    z-index: 20;
+    transition: color .35s ease;
+    display: inline-block;
+    line-height: 1;
+  }
+
+  /* Sliding bg layer */
+  .btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    pointer-events: none;
+    transform: translateX(-120%) skewX(18deg);
+    transition: transform .45s cubic-bezier(.2,.9,.3,1);
+    background: #000;
+  }
+
+  .btn:hover::before {
+    transform: translateX(0) skewX(18deg);
+  }
+
+  /* Variants */
+.btn-primary {
+  background: #10b981; /* emerald-500 */
+  color: #fff;
+}
+.btn-primary::before {
+  background: #059669; /* emerald-600 */
+}
+  .btn-primary:hover span {
+    color: #fff;
+  }
+
+  .my-button {
+  padding-top: 0.5rem;   /* py-2 => 8px */
+  padding-bottom: 0.5rem;
+  padding-left: 0.75rem; /* px-3 => 12px */
+  padding-right: 0.75rem;
+  transition: all 0.2s ease; /* hover ke smooth effect ke liye */
+}
+
+.my-button:hover {
+  background-color: #16a34a; /* green-600 ka hex code */
+  border-radius: 0.5rem;     /* rounded-lg => 8px */
+  color:white;
+}
+
+
+  .btn-danger {
+    background: #ff4d4d;
+    color: #fff;
+  }
+  .btn-danger::before {
+    background: #000;
+  }
+  .btn-danger:hover span {
+    color: #fff;
+  }
+
+  .btn-outline {
+    background: transparent;
+    border: 2px solid #66ff66;
+    color: #66ff66;
+  }
+  .btn-outline::before {
+    background: #66ff66;
+  }
+  .btn-outline:hover span {
+    color: #fff;
+  }
+}
+
+
+
+
+

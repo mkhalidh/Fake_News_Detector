@@ -1,0 +1,15 @@
+Project Structure:
+
+main.py
+Tools.txt
+backend/
+    main.py
+data/
+    Fake.csv
+    True.csv
+Graph/
+    dataCount.png
+    dataCountbarGraph.png
+models/
+    model.joblib
+    vectorizer.joblib
